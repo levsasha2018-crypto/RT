@@ -1,0 +1,60 @@
+задание: 3.3.1
+проект: 331-uart
+конденсатор, мкФ: 10
+устройство: 2e8a:000a
+серийный номер: E66098F29B998932
+порт: COM17
+начало: 2026-12-10T17:03:59
+   0.000 --> 
+   0.504 --> help
+   0.505 <-- help
+   0.505 <-- help              list of commands
+   0.505 <-- info              device passport
+   0.505 <-- uptime            time since reset
+   0.505 <-- led_enable        turn LED on
+   0.505 <-- led_disable       turn LED off
+   0.505 <-- led_blink         blink LED
+   0.505 <-- led_period        set blink period: led_period <period_ms>
+   0.505 <-- button            button state and press count
+   0.505 <-- pi_start          start pi calculation: pi_start [<terms>]
+   0.505 <-- pi                pi calculation state or last result
+   0.505 <-- profiling         stopwatch counts, means and maxima
+   0.506 <-- profiling_reset   reset all stopwatches
+   0.506 <-- edge              rise and fall of the RC line: edge pp|od
+   0.506 <-- loop              UART0 loopback: loop internal|pins
+   0.506 <-- echo              text through UART0 and back: echo <text>
+   0.506 <-- link              UART0 to UART1 and back: link <text>
+   0.506 <-- baud_shift        shift UART1 baud rate: baud_shift <percent>
+   0.506 <-- text              32 characters from UART1 to UART0
+   0.506 <-- parity            parity of UART0 and UART1: parity <rx> <tx>
+   0.506 <-- block             64 bytes from UART1 to UART0: block irq|poll
+   0.568 <-- scope             UART0 line on ADC: scope <baud> <text>
+   1.510 --> info
+   1.571 <-- info
+   1.571 <-- name: rt-uart
+   1.571 <-- version: 1.0.0
+   1.571 <-- project: 331-uart
+   1.571 <-- repo: https://github.com/levsasha2018-crypto/RT
+   1.571 <-- board: pico
+   1.571 <-- serial: E66098F29B998932
+   1.571 <-- chip: manufacturer 0x927, part 0x0002, revision 1
+   1.571 <-- pico-sdk: 2.3.0
+   2.516 --> edge pp
+   2.577 <-- edge pp
+   2.577 <-- edge pp: rise 9.124 ms, fall 8.757 ms
+   5.525 --> edge od
+   5.589 <-- edge od
+   6.659 <-- edge od: rise 367.802 ms, fall 8.783 ms
+  10.530 --> edge pp
+  10.592 <-- edge pp
+  10.592 <-- edge pp: rise 9.108 ms, fall 8.755 ms
+  13.539 --> edge od
+  13.603 <-- edge od
+  14.614 <-- edge od: rise 368.010 ms, fall 8.773 ms
+  18.565 --> edge xx
+  18.627 <-- edge xx
+  18.627 <-- error: usage edge pp|od
+  19.069 --> edge
+  19.132 <-- edge
+  19.132 <-- error: usage edge pp|od
+итог: отправлено кадров 9, принято строк 43

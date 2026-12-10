@@ -7,7 +7,8 @@ $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path $PSScriptRoot
 $projects = @('112-blink', '121-blink-reg', '122-led-button',
     '123-led-button-debounce', '131-hello-usb', '133-led-button-usb', '134-led-module',
-    '211-command-usb', '221-command-time', '231-firmware-template', '239-two-buttons', '311-adc', '321-audio-recorder')
+    '211-command-usb', '221-command-time', '231-firmware-template', '239-two-buttons', '311-adc', '321-audio-recorder',
+    '331-uart', '411-i2c-spi', '421-bme', '431-display')
 if ($Project -ne 'all') {
     if ($Project -notin $projects) { throw "Unknown project: $Project" }
     $projects = @($Project)

@@ -1,0 +1,68 @@
+задание: 3.3.2
+проект: 331-uart
+устройство: 2e8a:000a
+серийный номер: E66098F29B998932
+порт: COM17
+начало: 2026-12-10T17:05:24
+   0.000 --> 
+   0.502 --> help
+   0.503 <-- help
+   0.503 <-- help              list of commands
+   0.503 <-- info              device passport
+   0.503 <-- uptime            time since reset
+   0.503 <-- led_enable        turn LED on
+   0.503 <-- led_disable       turn LED off
+   0.503 <-- led_blink         blink LED
+   0.504 <-- led_period        set blink period: led_period <period_ms>
+   0.504 <-- button            button state and press count
+   0.504 <-- pi_start          start pi calculation: pi_start [<terms>]
+   0.504 <-- pi                pi calculation state or last result
+   0.504 <-- profiling         stopwatch counts, means and maxima
+   0.504 <-- profiling_reset   reset all stopwatches
+   0.504 <-- edge              rise and fall of the RC line: edge pp|od
+   0.504 <-- loop              UART0 loopback: loop internal|pins
+   0.504 <-- echo              text through UART0 and back: echo <text>
+   0.504 <-- link              UART0 to UART1 and back: link <text>
+   0.505 <-- baud_shift        shift UART1 baud rate: baud_shift <percent>
+   0.505 <-- text              32 characters from UART1 to UART0
+   0.505 <-- parity            parity of UART0 and UART1: parity <rx> <tx>
+   0.505 <-- block             64 bytes from UART1 to UART0: block irq|poll
+   0.566 <-- scope             UART0 line on ADC: scope <baud> <text>
+   1.509 --> info
+   1.570 <-- info
+   1.570 <-- name: rt-uart
+   1.570 <-- version: 1.0.0
+   1.570 <-- project: 331-uart
+   1.570 <-- repo: https://github.com/levsasha2018-crypto/RT
+   1.570 <-- board: pico
+   1.570 <-- serial: E66098F29B998932
+   1.570 <-- chip: manufacturer 0x927, part 0x0002, revision 1
+   1.570 <-- pico-sdk: 2.3.0
+   2.519 --> loop internal
+   2.582 <-- loop internal
+   2.582 <-- loop: internal
+   3.029 --> echo ping
+   3.092 <-- echo ping
+   3.092 <-- rx: ping err: none
+   3.534 --> echo 0123456789ABCDEFGHIJKLMNOPQRSTUV
+   3.598 <-- echo 0123456789ABCDEFGHIJKLMNOPQRSTUV
+   3.598 <-- rx: 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   4.039 --> loop pins
+   4.101 <-- loop pins
+   4.101 <-- loop: pins
+   4.601 --> echo ping
+   4.663 <-- echo ping
+   4.663 <-- rx: ping err: none
+   5.102 --> echo 0123456789ABCDEFGHIJKLMNOPQRSTUV
+   5.164 <-- echo 0123456789ABCDEFGHIJKLMNOPQRSTUV
+   5.164 <-- rx: 0123456789ABCDEFGHIJKLMNOPQRSTUV err: none
+   5.609 --> echo 0123456789ABCDEFGHIJKLMNOPQRSTUVW
+   5.672 <-- echo 0123456789ABCDEFGHIJKLMNOPQRSTUVW
+   5.672 <-- error: text longer than 32
+   6.114 --> echo
+   6.178 <-- echo
+   6.178 <-- error: usage echo <text>
+   6.620 --> loop xx
+   6.684 <-- loop xx
+   6.684 <-- error: usage loop internal|pins
+итог: отправлено кадров 12, принято строк 49
